@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1797874488.47156 "cv-fr.tex" "cv-fr.pdf" "cv-fr" 1797874488.8866 0
+["pdflatex"] 1797877324.52436 "cv-fr.tex" "cv-fr.pdf" "cv-fr" 1797877325.47419 0
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1622837620 2920 d63721872b8c77041b88e51b8f7c291d ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1622837620 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free2.enc" 1622837620 2906 e48aa7c95dea478a2e011bcb4f7878c9 ""
@@ -105,9 +105,9 @@
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1795478400 43785 66587115382950aca692b5f6e3c2fb74 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1796148488 5572652 80c89e805a99c1cf2b169a830b820ca9 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1797711009 3520501 f1ab57dfcfd36d04a43b8187cc4e641b ""
-  "cv-fr.aux" 1797874488.84004 1145 490fd902472f848388577d7abfc12652 "pdflatex"
-  "cv-fr.out" 1797874488.84004 844 41fbe1a15e0d34e8fb713bef09f62082 "pdflatex"
-  "cv-fr.tex" 1797874487.08602 8558 08f7e87e0c5199549d38ce302cd6f0a3 ""
+  "cv-fr.aux" 1797877325.31512 1145 490fd902472f848388577d7abfc12652 "pdflatex"
+  "cv-fr.out" 1797877325.31712 844 41fbe1a15e0d34e8fb713bef09f62082 "pdflatex"
+  "cv-fr.tex" 1797877322.56308 8554 3f696887b213154e511afac12830ad04 ""
   "cvstyle.sty" 1797874084.793 2316 dbb44ac53319ea1a7b9ae8928d659ef5 ""
   (generated)
   "cv-fr.aux"

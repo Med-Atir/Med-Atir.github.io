@@ -154,7 +154,7 @@ open · from July 2027<span class="cursor"></span></pre>
                 <p class="work-tagline">The website and owner app of a Casablanca fitness-equipment retailer, live in production.</p>
                 <p class="work-summary">Built with one other developer for a paying client. I led the public website, ran its OWASP security audit and set up the deployment, and I added features to the owner app.</p>
                 <dl class="stats"><div class="stat"><dt>browser tests, 28 of them OWASP</dt><dd>78/78</dd></div><div class="stat"><dt>exploitable flaws in the audit</dt><dd>0</dd></div><div class="stat"><dt>home page, under a 150 KB budget</dt><dd>144 KB</dd></div></dl>
-                <p class="stack">React · TypeScript · Vite · Django REST · PostgreSQL · Docker · Caddy</p>
+                <p class="stack">Django REST · PostgreSQL · Docker · Caddy · OWASP ZAP</p>
                 <div class="work-actions">
                     <button type="button" class="btn btn-primary" data-case="fayou" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
                     <a class="btn btn-ghost" href="https://www.fayoufitness.ma" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg><span>Live site</span></a>
@@ -167,12 +167,12 @@ open · from July 2027<span class="cursor"></span></pre>
                 <h3>The problem</h3>
                 <p>The owner, who is not technical, needed a fast catalogue with visible prices and quote requests, plus a simple app to manage requests and products. Customers’ data had to stay protected, and no ad tracking could run before consent, as Moroccan law 09-08 requires.</p>
                 <h3>What I built</h3>
-                <ul><li>Public site: React and TypeScript, pre-rendered to static HTML at build time from the catalogue the owner publishes. It calls only three public API routes, so there is no database, account or admin surface to attack.</li><li>Owner app: a React PWA on Django REST, PostgreSQL and Celery. My parts include printable PDF receipts, catalogue publishing and the pricing rules.</li><li>Deployment: Docker behind Caddy (automatic HTTPS, HSTS) on an Azure VM, with deploy and backup scripts and one script that runs every test suite in Docker before a release.</li></ul>
+                <ul><li>Public site: pre-rendered to static HTML at build time from the catalogue the owner publishes. It calls only three public API routes, so there is no database, account or admin surface to attack.</li><li>Owner app: an installable web app on Django REST, PostgreSQL and Celery. My parts include printable PDF receipts, catalogue publishing and the pricing rules.</li><li>Deployment: Docker behind Caddy (automatic HTTPS, HSTS) on an Azure VM, with deploy and backup scripts and one script that runs every test suite in Docker before a release.</li></ul>
                 <h3>Results</h3>
                 <p>OWASP Top 10 / WSTG audit of the public site: 75/75 unit tests, 78/78 browser tests including 28 security tests, 53/53 manual checks on desktop and phone, no known-vulnerable dependency and no secret in the build. Strict Content-Security-Policy with no inline scripts, and intercepted traffic confirmed no request to Meta before consent.</p>
                 <h3>Known limits</h3>
                 <p>The repository is private because it is client work; the site itself is public.</p>
-                <p class="stack">React · TypeScript · Vite · Django REST · PostgreSQL · Docker · Caddy</p>
+                <p class="stack">Django REST · PostgreSQL · Docker · Caddy · OWASP ZAP</p>
                 <div class="work-actions"><a class="btn btn-primary" href="https://www.fayoufitness.ma" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg><span>Live site</span></a></div>
             </template>
         </article>
