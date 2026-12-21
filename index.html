@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mohammed Atir · Cybersecurity Engineering Student</title>
+    <meta name="description" content="Mohammed Atir, cybersecurity engineering student at ESI Rabat. Native C++ intrusion detection, Linux systems programming, and a secure production web platform for a client. Open to a summer 2027 internship.">
+    <meta name="author" content="Mohammed Atir">
+    <meta name="theme-color" content="#0b0d12">
+    <link rel="canonical" href="https://med-atir.github.io/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mohammed Atir · Cybersecurity Engineering Student">
+    <meta property="og:description" content="Mohammed Atir, cybersecurity engineering student at ESI Rabat. Native C++ intrusion detection, Linux systems programming, and a secure production web platform for a client. Open to a summer 2027 internship.">
+    <meta property="og:url" content="https://med-atir.github.io/">
+    <meta property="og:site_name" content="Mohammed Atir">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://med-atir.github.io/img/og-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mohammed Atir, cybersecurity engineering portfolio">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohammed Atir · Cybersecurity Engineering Student">
+    <meta name="twitter:description" content="Mohammed Atir, cybersecurity engineering student at ESI Rabat. Native C++ intrusion detection, Linux systems programming, and a secure production web platform for a client. Open to a summer 2027 internship.">
+    <meta name="twitter:image" content="https://med-atir.github.io/img/og-preview.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%2338bdf8'%3EMA%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20261221h">
+    <script>
+        (function () {
+            var t = localStorage.getItem('theme');
+            if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Mohammed Atir", "url": "https://med-atir.github.io/", "image": "https://med-atir.github.io/img/portrait-cutout.webp", "email": "mailto:mohammedatir97@gmail.com", "jobTitle": "Cybersecurity Engineering Student", "affiliation": {"@type": "CollegeOrUniversity", "name": "ESI Rabat"}, "knowsAbout": ["Cybersecurity", "Network intrusion detection", "C++", "Linux systems programming", "Machine learning", "Web application security"], "sameAs": ["https://github.com/Med-Atir", "https://www.linkedin.com/in/atir-mohammed-a00a2434b/", "https://www.root-me.org/Med_At", "https://profile.hackthebox.com/profile/01a101b1-f447-7124-aeb6-d67ae461069d", "https://www.kaggle.com/mohammedatir97", "https://codeforces.com/profile/Med-Atir", "https://www.credly.com/users/atir-mohammed.e688f81f"]}</script>
+</head>
+<body>
+<canvas class="bg-net" id="bg-net" aria-hidden="true"></canvas>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="wordmark" href="#top">Mohammed Atir</a>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <a href="#work">Work</a>
+            <a href="#experience">Experience</a>
+            <a href="#credentials">Credentials</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+            <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch between dark and light theme">
+                <span class="i-sun"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span><span class="i-moon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+            </button>
+            <a class="btn btn-primary btn-sm" href="CV-fr.pdf" download="Mohammed-Atir-CV-FR.pdf" hreflang="fr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>CV</span></a>
+            <button type="button" class="icon-btn nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+    </div>
+</header>
+
+<main id="main">
+    <section class="hero" id="top">
+        <canvas class="hero-net" id="hero-net" aria-hidden="true"></canvas>
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <p class="availability"><span class="dot" aria-hidden="true"></span>Looking for a 1–2 month summer internship · from July 2027 · Rabat or remote</p>
+                <h1 class="hero-title">Cybersecurity engineering student who builds <span class="grad">real security tools</span>, and ships them.</h1>
+                <p class="hero-lede">I’m Mohammed Atir, a first-year engineering student in information systems security at <strong>ESI Rabat</strong>. I like to understand how systems work underneath, then build tools that hold up in real use: an intrusion detector in C++, Linux synchronisation from scratch, and a web platform now in production for a paying client.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary btn-lg" href="CV-fr.pdf" download="Mohammed-Atir-CV-FR.pdf" hreflang="fr"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download CV (French)</span></a>
+                    <a class="btn btn-ghost btn-lg" href="#work"><span>See the work</span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+                    <a class="text-link" href="CV.pdf" download="Mohammed-Atir-CV-EN.pdf">English version (PDF)</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="portrait-stage">
+                    <div class="halo" aria-hidden="true"></div>
+                    <div class="orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <img class="hero-portrait" src="img/portrait-cutout.webp" alt="Mohammed Atir" width="640" height="800" fetchpriority="high">
+                </div>
+                <div class="terminal" role="img" aria-label="Terminal: whoami returns Mohammed Atir, cybersecurity at ESI Rabat. NetSentry replay of MACCDC 2012: 428,713 packets, zero crashes, macro F1 0.91. Status: open to an internship from July 2027.">
+                    <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>~/mohammed</span></div>
+                    <pre class="term-body" id="term-body" aria-hidden="true"><span class="p">$</span> whoami
+mohammed-atir · cybersecurity @ ESI Rabat
+<span class="p">$</span> netsentry --replay maccdc2012.pcap
+<span class="ok">428,713 packets · 0 crashes · F1 0.91</span>
+<span class="p">$</span> status --internship
+open · from July 2027<span class="cursor"></span></pre>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <dl class="figures">
+                <div><dt>detection score (macro F1) of my C++ intrusion detector</dt><dd data-count="0.91" data-dec="2">0.91</dd></div>
+                <div><dt>projects built, from low-level C to a live client site</dt><dd data-count="13" data-suffix="+">13+</dd></div>
+                <div><dt>security and browser tests passed on a paid client site</dt><dd data-count="78" data-suffix="/78">78/78</dd></div>
+                <div><dt>certifications, each verifiable online</dt><dd data-count="15">15</dd></div>
+            </dl>
+        </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+        <div class="container">
+            <header class="section-head">
+                <p class="eyebrow">Projects</p>
+                <h2 id="work-title">Projects, measured</h2>
+                <p>For each one: what it does, what I did, the results, and what it still gets wrong. The case studies have the details.</p>
+            </header>
+            
+        <article class="work spot" id="work-netsentry">
+            <figure class="work-media">
+                <img src="img/covers/netsentry.webp" alt="NetSentry replaying the MACCDC 2012 capture, with its key results: macro F1 0.91, 98% accuracy, 428,713 packets replayed" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="work-body">
+                <p class="eyebrow">Personal project · Security &amp; ML · 2026</p>
+                <h3 class="work-title">NetSentry</h3>
+                <p class="work-tagline">A native intrusion detection system that names known attacks and flags the unusual ones.</p>
+                <p class="work-summary">C++17 and Qt 6 desktop NIDS. It captures live traffic or replays pcap files, builds bidirectional flows with 30 features each, and runs a two-stage LightGBM → Isolation Forest cascade on ONNX Runtime, with no Python at runtime.</p>
+                <dl class="stats"><div class="stat"><dt>macro F1 on 1.33M held-out flows</dt><dd>0.91</dd></div><div class="stat"><dt>accuracy across 6 classes</dt><dd>98%</dd></div><div class="stat"><dt>packets replayed, zero crashes</dt><dd>428K</dd></div></dl>
+                <p class="stack">C++17 · Qt 6 · PcapPlusPlus · ONNX Runtime · LightGBM · SQLite</p>
+                <div class="work-actions">
+                    <button type="button" class="btn btn-primary" data-case="netsentry" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+                    <a class="btn btn-ghost" href="https://github.com/Med-Atir/NetSentry" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source code</span></a>
+                </div>
+            </div>
+            <template id="case-netsentry">
+                <p class="eyebrow">Personal project · Security &amp; ML · 2026</p>
+                <h2 class="case-title" id="case-heading">NetSentry</h2>
+                <p class="case-lede">A native intrusion detection system that names known attacks and flags the unusual ones.</p>
+                <h3>The problem</h3>
+                <p>Signature-only sniffers miss novel traffic, and Python ML pipelines are heavy to ship as a desktop tool. I wanted a self-contained native NIDS that names known attacks confidently and still surfaces unusual flows without flooding the analyst.</p>
+                <h3>What I built</h3>
+                <ul><li>PcapPlusPlus decodes L2–L4 headers and TCP flags on a background thread; a FlowManager keys flows by 5-tuple with 1-second eviction and computes 30 CICFlowMeter-style features.</li><li>Stage 1, a LightGBM model exported to ONNX, reports an attack only above a per-class calibrated threshold (0.85–0.90). Confidently benign flows skip Stage 2.</li><li>Stage 2, an Isolation Forest trained on benign traffic only, gives a second opinion on uncertain flows.</li><li>Results reach the Qt 6 GUI through queued signals and are stored in SQLite with timestamp, 5-tuple, scores and severity.</li></ul>
+                <h3>Results</h3>
+                <p>98% accuracy and 0.91 macro F1 on a 20% held-out split of CSE-CIC-IDS2018 (1,331,907 flows); DoS, DDoS and brute force reach F1 1.00. The Isolation Forest reaches ROC-AUC 0.86 and, at 5% false alarms, flags 56% of botnet flows where Stage 1 recall is 0.55. Replaying MACCDC 2012 processed 428,713 packets in one session with no crashes.</p>
+                <h3>Known limits</h3>
+                <p>Botnet and infiltration recall is still weak, live HTTPS traffic differs from the training data, and throughput has not been benchmarked yet.</p>
+                <p class="stack">C++17 · Qt 6 · PcapPlusPlus · ONNX Runtime · LightGBM · SQLite</p>
+                <div class="work-actions"><a class="btn btn-primary" href="https://github.com/Med-Atir/NetSentry" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source code</span></a></div>
+            </template>
+        </article>
+        <article class="work spot is-reversed" id="work-fayou">
+            <figure class="work-media">
+                <img src="img/covers/fayou.webp" alt="Home page of fayoufitness.ma in a browser, with the audit results: 78/78 browser tests, strict CSP, 144 KB home page" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="work-body">
+                <p class="eyebrow">Client work · Full-stack &amp; security · 2026</p>
+                <h3 class="work-title">FAYOU Fitness</h3>
+                <p class="work-tagline">The website and owner app of a Casablanca fitness-equipment retailer, live in production.</p>
+                <p class="work-summary">Built with one other developer for a paying client. I led the public website, ran its OWASP security audit and set up the deployment, and I added features to the owner app.</p>
+                <dl class="stats"><div class="stat"><dt>browser tests, 28 of them OWASP</dt><dd>78/78</dd></div><div class="stat"><dt>exploitable flaws in the audit</dt><dd>0</dd></div><div class="stat"><dt>home page, under a 150 KB budget</dt><dd>144 KB</dd></div></dl>
+                <p class="stack">React · TypeScript · Vite · Django REST · PostgreSQL · Docker · Caddy</p>
+                <div class="work-actions">
+                    <button type="button" class="btn btn-primary" data-case="fayou" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+                    <a class="btn btn-ghost" href="https://www.fayoufitness.ma" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg><span>Live site</span></a>
+                </div>
+            </div>
+            <template id="case-fayou">
+                <p class="eyebrow">Client work · Full-stack &amp; security · 2026</p>
+                <h2 class="case-title" id="case-heading">FAYOU Fitness</h2>
+                <p class="case-lede">The website and owner app of a Casablanca fitness-equipment retailer, live in production.</p>
+                <h3>The problem</h3>
+                <p>The owner, who is not technical, needed a fast catalogue with visible prices and quote requests, plus a simple app to manage requests and products. Customers’ data had to stay protected, and no ad tracking could run before consent, as Moroccan law 09-08 requires.</p>
+                <h3>What I built</h3>
+                <ul><li>Public site: React and TypeScript, pre-rendered to static HTML at build time from the catalogue the owner publishes. It calls only three public API routes, so there is no database, account or admin surface to attack.</li><li>Owner app: a React PWA on Django REST, PostgreSQL and Celery. My parts include printable PDF receipts, catalogue publishing and the pricing rules.</li><li>Deployment: Docker behind Caddy (automatic HTTPS, HSTS) on an Azure VM, with deploy and backup scripts and one script that runs every test suite in Docker before a release.</li></ul>
+                <h3>Results</h3>
+                <p>OWASP Top 10 / WSTG audit of the public site: 75/75 unit tests, 78/78 browser tests including 28 security tests, 53/53 manual checks on desktop and phone, no known-vulnerable dependency and no secret in the build. Strict Content-Security-Policy with no inline scripts, and intercepted traffic confirmed no request to Meta before consent.</p>
+                <h3>Known limits</h3>
+                <p>The repository is private because it is client work; the site itself is public.</p>
+                <p class="stack">React · TypeScript · Vite · Django REST · PostgreSQL · Docker · Caddy</p>
+                <div class="work-actions"><a class="btn btn-primary" href="https://www.fayoufitness.ma" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg><span>Live site</span></a></div>
+            </template>
+        </article>
+        <article class="work spot" id="work-sokoban">
+            <figure class="work-media">
+                <img src="img/covers/sokoban.webp" alt="Illustration of a Sokoban board with a BFS hint path, next to the three code layers: ui, core and storage" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="work-body">
+                <p class="eyebrow">Team project · Lead of 5 · C · 2026</p>
+                <h3 class="work-title">Sokoban in C17 &amp; SDL3</h3>
+                <p class="work-tagline">A complete puzzle game, with a BFS solver that gives hints and optimal solutions.</p>
+                <p class="work-summary">ESI course project in plain C with a team of five. I set the architecture and the header contracts so everyone could work in parallel, then wrote the engine core.</p>
+                <dl class="stats"><div class="stat"><dt>developers, one shared CMake build</dt><dd>5</dd></div><div class="stat"><dt>decoupled layers: core, storage, UI</dt><dd>3</dd></div><div class="stat"><dt>solver for hints and optimal solutions</dt><dd>BFS</dd></div></dl>
+                <p class="stack">C17 · SDL3 · CMake · Valgrind · AddressSanitizer</p>
+                <div class="work-actions">
+                    <button type="button" class="btn btn-primary" data-case="sokoban" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+                    <a class="btn btn-ghost" href="https://github.com/Med-Atir/Sokoban" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source code</span></a>
+                </div>
+            </div>
+            <template id="case-sokoban">
+                <p class="eyebrow">Team project · Lead of 5 · C · 2026</p>
+                <h2 class="case-title" id="case-heading">Sokoban in C17 &amp; SDL3</h2>
+                <p class="case-lede">A complete puzzle game, with a BFS solver that gives hints and optimal solutions.</p>
+                <h3>The problem</h3>
+                <p>Build a complete game in plain C with five people, keeping the engine testable without the graphics layer and free of memory errors.</p>
+                <h3>What I built</h3>
+                <ul><li>Three layers: core/ in pure C with no SDL, storage/ for levels and scores, ui/ on SDL3 and SDL3_ttf.</li><li>I wrote game.c (state machine, timer, main loop), stack.c (linked-list undo/redo with quotas and replay export) and bfs.c (a FIFO of cloned grids plus a hash table of visited states).</li><li>UML class and use-case diagrams came first; the header contracts let the five members build in parallel.</li></ul>
+                <h3>Results</h3>
+                <p>Full gameplay with deadlock detection, undo/redo, BFS hints, an optimal solution unlocked after a win, per-level records and a step-by-step replay player. Memory checked with Valgrind and AddressSanitizer.</p>
+                <h3>Known limits</h3>
+                <p>The BFS solver explores the full state space, so very large levels would need A* with a better heuristic.</p>
+                <p class="stack">C17 · SDL3 · CMake · Valgrind · AddressSanitizer</p>
+                <div class="work-actions"><a class="btn btn-primary" href="https://github.com/Med-Atir/Sokoban" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source code</span></a><a class="btn btn-ghost" href="https://github.com/Med-Atir/Sokoban_Demo" target="_blank" rel="noopener noreferrer"><span>Extended version (SQLite, level editor)</span></a></div>
+            </template>
+        </article>
+        <div class="projects-more" id="projects-more">
+        <article class="work spot is-reversed" id="work-semaphores">
+            <figure class="work-media">
+                <img src="img/covers/posix.webp" alt="Producer and consumer processes sharing a buffer through mmap, synchronised with P and V" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="work-body">
+                <p class="eyebrow">ESI course work · Operating systems · Nov 2026</p>
+                <h3 class="work-title">Semaphores from Scratch</h3>
+                <p class="work-tagline">Dijkstra’s P and V rebuilt without semaphore.h or mutexes, twice: with processes and with threads, to solve the producer–consumer problem.</p>
+                <p class="work-summary">Operating systems coursework at ESI. I wrote both versions and a technical report that compares them and documents their limits.</p>
+                <dl class="stats"><div class="stat"><dt>architectures: processes and threads</dt><dd>2</dd></div><div class="stat"><dt>OS synchronisation primitives used</dt><dd>0</dd></div><div class="stat"><dt>enqueue and dequeue in the thread version</dt><dd>O(1)</dd></div></dl>
+                <p class="stack">C · Linux · POSIX signals · mmap · pthreads</p>
+                <div class="work-actions">
+                    <button type="button" class="btn btn-primary" data-case="semaphores" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+                    <a class="btn btn-ghost" href="https://github.com/Med-Atir/posix-semaphores-from-scratch" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a>
+                </div>
+            </div>
+            <template id="case-semaphores">
+                <p class="eyebrow">ESI course work · Operating systems · Nov 2026</p>
+                <h2 class="case-title" id="case-heading">Semaphores from Scratch</h2>
+                <p class="case-lede">Dijkstra’s P and V rebuilt without semaphore.h or mutexes, twice: with processes and with threads, to solve the producer–consumer problem.</p>
+                <h3>The problem</h3>
+                <p>Use semaphores without using the ones the OS provides: no &lt;semaphore.h&gt;, no pthread mutex or condition variable. The goal was to see how the execution model (processes or threads) changes memory sharing, how a task is put to sleep, and where races appear on a multi-core CPU.</p>
+                <h3>What I built</h3>
+                <ul><li>Process version: the buffer and the semaphore state live in anonymous shared memory (mmap with MAP_SHARED), because fork’s copy-on-write would otherwise give each process its own copy. A blocked task stops itself with SIGSTOP and is woken with SIGCONT.</li><li>Thread version: the heap is already shared, so the waiting queue is a linked list in O(1). SIGUSR1 is masked with pthread_sigmask and waited for with sigwait, which closes the lost wake-up window.</li><li>Two semaphores (full and empty) cross-signal between producer and consumer, so neither one busy-waits and neither one deadlocks.</li></ul>
+                <h3>Results</h3>
+                <p>Both versions run the producer–consumer exchange correctly when pinned to one core with taskset, which reproduces the single-processor setting Dijkstra designed for. A French technical report explains each design choice.</p>
+                <h3>Known limits</h3>
+                <p>P and V are not atomic on several cores; the next step is C11 atomics or a spinlock around the critical section. The process version keeps a small lost wake-up window between enqueuing and SIGSTOP.</p>
+                <p class="stack">C · Linux · POSIX signals · mmap · pthreads</p>
+                <div class="work-actions"><a class="btn btn-ghost" href="https://github.com/Med-Atir/posix-semaphores-from-scratch" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a></div>
+            </template>
+        </article>
+        <article class="work spot" id="work-netassas">
+            <figure class="work-media">
+                <img src="img/covers/netassas.webp" alt="NetAssas dashboard above its pipeline: Scapy capture, features, XGBoost, Isolation Forest, firewall" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="work-body">
+                <p class="eyebrow">Personal project · Security &amp; ML · 2026</p>
+                <h3 class="work-title">NetAssas</h3>
+                <p class="work-tagline">A Windows packet sniffer that scores live traffic with machine learning and can block a flagged IP. The Python prototype that NetSentry later replaced.</p>
+                <p class="work-summary">My first intrusion detector, written in Python for Windows. It taught me what mattered for detection, and its limits led me to rebuild it natively as NetSentry.</p>
+                <dl class="stats"><div class="stat"><dt>models: XGBoost for known attacks, Isolation Forest for outliers</dt><dd>2</dd></div><div class="stat"><dt>standalone Windows executable, no Python needed</dt><dd>1</dd></div><div class="stat"><dt>clean packets between buffer purges</dt><dd>500</dd></div></dl>
+                <p class="stack">Python · Scapy · Npcap · XGBoost · Isolation Forest · PyQt6</p>
+                <div class="work-actions">
+                    <button type="button" class="btn btn-primary" data-case="netassas" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+                    <a class="btn btn-ghost" href="https://github.com/Med-Atir/NetAssas" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a>
+                </div>
+            </div>
+            <template id="case-netassas">
+                <p class="eyebrow">Personal project · Security &amp; ML · 2026</p>
+                <h2 class="case-title" id="case-heading">NetAssas</h2>
+                <p class="case-lede">A Windows packet sniffer that scores live traffic with machine learning and can block a flagged IP. The Python prototype that NetSentry later replaced.</p>
+                <h3>The problem</h3>
+                <p>I wanted to see whether a light ML model could flag suspicious traffic live on an ordinary Windows machine, and act on it, without a heavy security stack.</p>
+                <h3>What I built</h3>
+                <ul><li>Capture: Scapy and Npcap sniff live interfaces on a background thread and decode Ethernet, IP, TCP, UDP and ICMP.</li><li>Scoring: XGBoost flags known patterns such as floods, brute-force bursts and scans; an Isolation Forest trained on normal traffic flags statistical outliers.</li><li>Response: optional blocking of a flagged remote IP through the Windows Firewall (netsh). The local IP is whitelisted so the tool cannot lock its own host out.</li><li>A PyQt6 dashboard shows the live feed, protocol mix and alerts. The packet buffer is purged every 500 clean packets to keep memory low, and PyInstaller ships it as a standalone executable.</li></ul>
+                <h3>Results</h3>
+                <p>A working end-to-end tool: capture, scoring, alerting and optional blocking in one Windows executable that needs no Python install.</p>
+                <h3>Known limits</h3>
+                <p>Python and per-packet scoring limit throughput, and it runs only on Windows. These limits are why I rebuilt the idea in C++ as NetSentry, with flow-level features and a calibrated two-stage model.</p>
+                <p class="stack">Python · Scapy · Npcap · XGBoost · Isolation Forest · PyQt6</p>
+                <div class="work-actions"><a class="btn btn-ghost" href="https://github.com/Med-Atir/NetAssas" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a></div>
+            </template>
+        </article>
+        <article class="work spot is-reversed" id="work-eclass-desktop">
+            <figure class="work-media">
+                <img src="img/covers/eclass-desktop.webp" alt="The E-Class desktop app in Qt: the professor dashboard with class, document and question counts" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="work-body">
+                <p class="eyebrow">Course project · Object-oriented programming · May 2026</p>
+                <h3 class="work-title">E-Class Desktop</h3>
+                <p class="work-tagline">A Qt desktop app where professors run virtual classes and students follow them: documents, videos, homework, announcements and questions.</p>
+                <p class="work-summary">Object-oriented programming project at the Faculty of Sciences of El Jadida. I designed it in UML first, then built it alone in C++ and Qt.</p>
+                <dl class="stats"><div class="stat"><dt>Qt screens for two roles</dt><dd>11</dd></div><div class="stat"><dt>class owns every database query</dt><dd>1</dd></div><div class="stat"><dt>views never touch the database</dt><dd>MVC</dd></div></dl>
+                <p class="stack">C++ · Qt 6 (Widgets, QSS) · SQLite · CMake · UML</p>
+                <div class="work-actions">
+                    <button type="button" class="btn btn-primary" data-case="eclass-desktop" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+                    <a class="btn btn-ghost" href="https://github.com/Med-Atir/E-class-desktop-version-" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a>
+                </div>
+            </div>
+            <template id="case-eclass-desktop">
+                <p class="eyebrow">Course project · Object-oriented programming · May 2026</p>
+                <h2 class="case-title" id="case-heading">E-Class Desktop</h2>
+                <p class="case-lede">A Qt desktop app where professors run virtual classes and students follow them: documents, videos, homework, announcements and questions.</p>
+                <h3>The problem</h3>
+                <p>Course material was spread over email, USB drives and WhatsApp. The brief was a centralised, lightweight tool for the OOP module, without the weight of a large web platform.</p>
+                <h3>What I built</h3>
+                <ul><li>Adapted MVC: the Qt views never touch the database. One Db class acts as the data controller, so moving from SQLite to PostgreSQL or MySQL means changing a single class.</li><li>Lazy loading: objects keep only the IDs of related records, and the full data is fetched when a screen needs it, instead of loading everything into RAM.</li><li>Polymorphism and dynamic_cast adapt the same windows to professor and student roles; Qt::WA_DeleteOnClose frees each window when it closes, to avoid leaks while navigating.</li><li>Class access codes, enrolment requests, document and video upload with local archiving, homework with deadlines, and a Q&amp;A board. Designed first in UML (Astah).</li></ul>
+                <h3>Results</h3>
+                <p>A complete desktop app with separate professor and student dashboards, built from UML and relational models.</p>
+                <h3>Known limits</h3>
+                <p>Single machine: the SQLite file sits next to the executable, so there is no multi-user server. That is what the web version addresses.</p>
+                <p class="stack">C++ · Qt 6 (Widgets, QSS) · SQLite · CMake · UML</p>
+                <div class="work-actions"><a class="btn btn-ghost" href="https://github.com/Med-Atir/E-class-desktop-version-" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a></div>
+            </template>
+        </article>
+        <article class="work spot" id="work-eclass-web">
+            <figure class="work-media">
+                <img src="img/covers/eclass-web.webp" alt="The E-Class web platform home page, with course management, homework tracking and announcements" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="work-body">
+                <p class="eyebrow">Course project · Web programming · Jun 2026</p>
+                <h3 class="work-title">E-Class Web</h3>
+                <p class="work-tagline">The class-management platform rebuilt for the browser in native PHP and MySQL, so professors and students can use it from anywhere.</p>
+                <p class="work-summary">Web programming project: the same service as the desktop app, rebuilt for the browser so many users can share it, with no framework.</p>
+                <dl class="stats"><div class="stat"><dt>MySQL tables linked by foreign keys</dt><dd>8</dd></div><div class="stat"><dt>roles with their own dashboards</dt><dd>2</dd></div><div class="stat"><dt>frameworks: native PHP and SQL</dt><dd>0</dd></div></dl>
+                <p class="stack">PHP · MySQL · HTML · CSS · JavaScript · XAMPP · UML</p>
+                <div class="work-actions">
+                    <button type="button" class="btn btn-primary" data-case="eclass-web" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+                    <a class="btn btn-ghost" href="https://github.com/Med-Atir/E-class-web-version-" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a>
+                </div>
+            </div>
+            <template id="case-eclass-web">
+                <p class="eyebrow">Course project · Web programming · Jun 2026</p>
+                <h2 class="case-title" id="case-heading">E-Class Web</h2>
+                <p class="case-lede">The class-management platform rebuilt for the browser in native PHP and MySQL, so professors and students can use it from anywhere.</p>
+                <h3>The problem</h3>
+                <p>Give the same service to many users at once, through a browser, for the Web Programming 2 module, without a framework so every part of the request and session flow is written by hand.</p>
+                <h3>What I built</h3>
+                <ul><li>Server side in native PHP: login and sign-up, sessions per role, and form handling split into main and secondary CRUD scripts.</li><li>Relational MySQL schema with strict primary and foreign keys, and junction tables for many-to-many relations such as students and classes.</li><li>Professors create classes, accept or refuse enrolment requests, publish files, announcements and homework, and answer questions. Students join with a class code, download material and track replies.</li><li>Use-case and class diagrams (Astah UML) were done before any code.</li></ul>
+                <h3>Results</h3>
+                <p>A multi-user web platform covering both roles, with a normalised database that keeps referential integrity.</p>
+                <h3>Known limits</h3>
+                <p>Built and tested on a local XAMPP stack, not deployed. A next version would add prepared statements everywhere, CSRF tokens and password-reset by email.</p>
+                <p class="stack">PHP · MySQL · HTML · CSS · JavaScript · XAMPP · UML</p>
+                <div class="work-actions"><a class="btn btn-ghost" href="https://github.com/Med-Atir/E-class-web-version-" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a></div>
+            </template>
+        </article>
+        <article class="work spot is-reversed" id="work-sor">
+            <figure class="work-media">
+                <img src="img/covers/sor.webp" alt="The SOR solver window with a 10 by 10 system and its iterations" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="work-body">
+                <p class="eyebrow">ESI course work · Matrix algebra · Team of 2 · Nov 2026</p>
+                <h3 class="work-title">SOR Equation Solver</h3>
+                <p class="work-tagline">A desktop solver for linear systems by successive over-relaxation, which checks convergence before it iterates and shows every step.</p>
+                <p class="work-summary">Matrix algebra assignment at ESI, built with a classmate. The numerical engine and the PyQt6 interface are kept in separate modules.</p>
+                <dl class="stats"><div class="stat"><dt>largest system solved from the interface</dt><dd>10×10</dd></div><div class="stat"><dt>convergence checked before iterating</dt><dd>ρ &lt; 1</dd></div><div class="stat"><dt>optimal relaxation factor estimated</dt><dd>ω</dd></div></dl>
+                <p class="stack">Python · NumPy · PyQt6</p>
+                <div class="work-actions">
+                    <button type="button" class="btn btn-primary" data-case="sor" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+                    <a class="btn btn-ghost" href="https://github.com/Med-Atir/SOR_Calculator" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a>
+                </div>
+            </div>
+            <template id="case-sor">
+                <p class="eyebrow">ESI course work · Matrix algebra · Team of 2 · Nov 2026</p>
+                <h2 class="case-title" id="case-heading">SOR Equation Solver</h2>
+                <p class="case-lede">A desktop solver for linear systems by successive over-relaxation, which checks convergence before it iterates and shows every step.</p>
+                <h3>The problem</h3>
+                <p>Matrix algebra assignment: solve Ax = b with the SOR iterative method, and make the method’s conditions visible instead of hiding them.</p>
+                <h3>What I built</h3>
+                <ul><li>engine.py holds all the maths in NumPy, separate from the PyQt6 interface (ui.py).</li><li>Before iterating it checks for zeros on the diagonal, singularity and ill-conditioning, and computes the spectral radius ρ(B_SOR) to confirm convergence.</li><li>A “Best ω” button estimates the optimal relaxation factor. Inputs accept fractions like 1/3 as well as decimals.</li><li>Every iteration is shown in a table, followed by a report: time, residual error and a comparison with a direct solve.</li></ul>
+                <h3>Results</h3>
+                <p>Systems up to 10×10 are solved with a verified convergence condition and a full iteration history. Built with Houssein Bahssine.</p>
+                <h3>Known limits</h3>
+                <p>Dense matrices only and a 10×10 limit in the interface; large sparse systems would need sparse storage.</p>
+                <p class="stack">Python · NumPy · PyQt6</p>
+                <div class="work-actions"><a class="btn btn-ghost" href="https://github.com/Med-Atir/SOR_Calculator" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Source</span></a></div>
+            </template>
+        </article>
+        <article class="work spot" id="work-data-analysis">
+            <figure class="work-media">
+                <img src="img/covers/data-analysis.webp" alt="Sea-level chart from the EPA dataset with two linear regressions projected to 2050" width="1200" height="750" loading="lazy" decoding="async">
+            </figure>
+            <div class="work-body">
+                <p class="eyebrow">freeCodeCamp certification projects · Oct 2026</p>
+                <h3 class="work-title">Data Analysis with Python</h3>
+                <p class="work-tagline">The five projects behind my freeCodeCamp certification, from a NumPy calculator to time-series and regression charts.</p>
+                <p class="work-summary">Five guided projects with automated tests, completed for the freeCodeCamp Data Analysis with Python certification.</p>
+                <dl class="stats"><div class="stat"><dt>projects behind one certificate</dt><dd>5</dd></div><div class="stat"><dt>of work, as stated on the certificate</dt><dd>~300 h</dd></div><div class="stat"><dt>sea-level projection from two regressions</dt><dd>2050</dd></div></dl>
+                <p class="stack">Python · Pandas · NumPy · SciPy · Matplotlib · Seaborn</p>
+                <div class="work-actions">
+                    <button type="button" class="btn btn-primary" data-case="data-analysis" aria-haspopup="dialog"><span>Read the case study</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+                    <a class="btn btn-ghost" href="https://github.com/Med-Atir/Sea-Level-Predictor" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Sea level</span></a><a class="btn btn-ghost" href="https://github.com/Med-Atir/Page-View-Time-Series-Visualizer" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Page views</span></a><a class="btn btn-ghost" href="https://github.com/Med-Atir/Medical-Data-Visualizer" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Medical data</span></a>
+                </div>
+            </div>
+            <template id="case-data-analysis">
+                <p class="eyebrow">freeCodeCamp certification projects · Oct 2026</p>
+                <h2 class="case-title" id="case-heading">Data Analysis with Python</h2>
+                <p class="case-lede">The five projects behind my freeCodeCamp certification, from a NumPy calculator to time-series and regression charts.</p>
+                <h3>The problem</h3>
+                <p>Five required projects, each with an automated test suite, to earn the Data Analysis with Python certification.</p>
+                <h3>What I built</h3>
+                <ul><li>Sea Level Predictor: linear regressions with scipy.stats.linregress on the EPA data, one on 1880–2013 and one from 2000, both projected to 2050.</li><li>Page View Time Series Visualizer: cleaned daily forum page views (dropping the top and bottom 2.5%), then line, bar and box plots by year and month.</li><li>Medical Data Visualizer: a categorical plot and a correlation heatmap after normalising cholesterol and glucose and computing an overweight flag from BMI.</li><li>Demographic Data Analyzer: census statistics with Pandas. Mean-Variance-Standard Deviation Calculator: NumPy statistics along both axes of a 3×3 matrix.</li></ul>
+                <h3>Results</h3>
+                <p>The five projects earned the Data Analysis with Python certification, which can be verified from the Credentials section.</p>
+                <h3>Known limits</h3>
+                <p>Guided projects with fixed specifications; NetSentry is where I applied these skills to my own data.</p>
+                <p class="stack">Python · Pandas · NumPy · SciPy · Matplotlib · Seaborn</p>
+                <div class="work-actions"><a class="btn btn-ghost" href="https://github.com/Med-Atir/Sea-Level-Predictor" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Sea level</span></a><a class="btn btn-ghost" href="https://github.com/Med-Atir/Page-View-Time-Series-Visualizer" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Page views</span></a><a class="btn btn-ghost" href="https://github.com/Med-Atir/Medical-Data-Visualizer" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Medical data</span></a><a class="btn btn-ghost" href="https://github.com/Med-Atir/Demographic-Data-Analyzer" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Demographic data</span></a><a class="btn btn-ghost" href="https://github.com/Med-Atir/MVSD_Calculator" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>Mean-variance calculator</span></a></div>
+            </template>
+        </article>
+            <p class="more-foot"><a class="text-link" href="https://github.com/Med-Atir" target="_blank" rel="noopener noreferrer">Everything else is on GitHub<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></p>
+        </div>
+        </div>
+    </section>
+
+    <section class="section section-alt" id="experience" aria-labelledby="exp-title">
+        <div class="container split">
+            <header class="section-head sticky-head">
+                <p class="eyebrow">Background</p>
+                <h2 id="exp-title">Work, teaching and study</h2>
+            </header>
+            <div>
+                <h3 class="tl-heading">Experience</h3>
+                <ol class="timeline">
+                <li class="tl-item">
+                    <span class="tl-date">Dec 2026</span>
+                    <div>
+                        <h4>Full-Stack Developer, freelance</h4>
+                        <p class="tl-org">FAYOU Fitness · Casablanca</p>
+                        <p>Public website, security audit and deployment for a fitness-equipment retailer, in a team of two. Live at fayoufitness.ma.</p>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <span class="tl-date">2024 – 2026</span>
+                    <div>
+                        <h4>Computer Science Tutor</h4>
+                        <p class="tl-org">University residence club · El Jadida</p>
+                        <p>Weekly sessions for first-year students on algorithms and data structures in C/C++, and on SQL and relational modelling.</p>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <span class="tl-date">2024 – 2025</span>
+                    <div>
+                        <h4>President</h4>
+                        <p class="tl-org">Iron Will Sports Club, Faculty of Sciences</p>
+                        <p>Ran the club’s governance and organised campus sports events.</p>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <span class="tl-date">2024 – 2026</span>
+                    <div>
+                        <h4>IT Lead</h4>
+                        <p class="tl-org">University residence sports club · El Jadida</p>
+                        <p>Managed member records, event scheduling and digital communications.</p>
+                    </div>
+                </li>
+                </ol>
+                <h3 class="tl-heading">Education</h3>
+                <ol class="timeline">
+                <li class="tl-item">
+                    <span class="tl-date">2026 – present</span>
+                    <div>
+                        <h4>Engineering degree, Information Systems Security &amp; Cyber Defense (ISSIC)</h4>
+                        <p class="tl-org">ESI Rabat</p>
+                        <p>Security, networks, operating systems, cryptography, software engineering and AI.</p>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <span class="tl-date">2024 – 2026</span>
+                    <div>
+                        <h4>DEUG in Applied Computer Science</h4>
+                        <p class="tl-org">Faculty of Sciences, Chouaib Doukkali University · El Jadida</p>
+                    </div>
+                </li>
+                <li class="tl-item">
+                    <span class="tl-date">2024</span>
+                    <div>
+                        <h4>Baccalaureate in Physical Sciences (French track)</h4>
+                        <p class="tl-org">Lycée 6 Novembre · Ouled Frej</p>
+                        
+                    </div>
+                </li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="credentials" aria-labelledby="cred-title">
+        <div class="container">
+            <header class="section-head">
+                <p class="eyebrow">Credentials</p>
+                <h2 id="cred-title">15 certifications, all verifiable</h2>
+                <p>Security first: IBM, OPSWAT and Cisco, then machine learning and data. Click any badge or line to open its public verification page.</p>
+            </header>
+            <ul class="badge-wall" aria-label="Badges and certificates"><li><a href="https://www.credly.com/badges/7dbd8a21-e05d-4d43-a4b0-d147d3f87e23" target="_blank" rel="noopener noreferrer" title="Incident Response and Systems Forensics · IBM · Nov 2026"><img src="img/badges/7dbd8a21.webp" alt="Incident Response and Systems Forensics, IBM badge" width="200" height="200" loading="lazy" decoding="async"></a></li><li><a href="https://www.credly.com/badges/31efc12f-8d17-4a61-b54c-e2e09e146be8" target="_blank" rel="noopener noreferrer" title="Security Operations and Management · IBM · Nov 2026"><img src="img/badges/31efc12f.webp" alt="Security Operations and Management, IBM badge" width="200" height="200" loading="lazy" decoding="async"></a></li><li><a href="https://www.credly.com/badges/1603372c-e16c-4875-a3df-a7da564c6fa7" target="_blank" rel="noopener noreferrer" title="Cloud Security · IBM · Nov 2026"><img src="img/badges/1603372c.webp" alt="Cloud Security, IBM badge" width="200" height="200" loading="lazy" decoding="async"></a></li><li><a href="https://www.credly.com/badges/e0706273-df9c-4b12-ac49-1d88f0ee24a1" target="_blank" rel="noopener noreferrer" title="System and Network Security · IBM · Oct 2026"><img src="img/badges/e0706273.webp" alt="System and Network Security, IBM badge" width="200" height="200" loading="lazy" decoding="async"></a></li><li><a href="https://www.credly.com/badges/efe86c05-ed8f-4191-ab73-d9a34fbdd724" target="_blank" rel="noopener noreferrer" title="Vulnerability Management · IBM · Oct 2026"><img src="img/badges/efe86c05.webp" alt="Vulnerability Management, IBM badge" width="200" height="200" loading="lazy" decoding="async"></a></li><li><a href="https://www.credly.com/badges/86a70656-b473-47f6-a679-4da08ed20793" target="_blank" rel="noopener noreferrer" title="Governance, Risk, Compliance and Data Privacy · IBM · Oct 2026"><img src="img/badges/86a70656.webp" alt="Governance, Risk, Compliance and Data Privacy, IBM badge" width="200" height="200" loading="lazy" decoding="async"></a></li><li><a href="https://www.credly.com/badges/c74019c7-e8af-4c27-9dc2-f584548a14a1" target="_blank" rel="noopener noreferrer" title="Introduction to Cybersecurity · Cisco · Jun 2026"><img src="img/badges/c74019c7.webp" alt="Introduction to Cybersecurity, Cisco badge" width="200" height="200" loading="lazy" decoding="async"></a></li><li><a href="https://learn.opswatacademy.com/certificate/8Z-yS2ktUA" target="_blank" rel="noopener noreferrer" title="Cybersecurity Fundamentals Associate (OCFA) · OPSWAT Academy · Oct 2026"><img src="img/badges/opswat-ocfa.webp" alt="Cybersecurity Fundamentals Associate (OCFA), OPSWAT Academy badge" width="200" height="200" loading="lazy" decoding="async"></a></li><li><a href="https://learn.opswatacademy.com/certificate/TNe5i99r6g" target="_blank" rel="noopener noreferrer" title="Introduction to Critical Infrastructure Protection · OPSWAT Academy · Oct 2026"><img src="img/badges/opswat-icip.webp" alt="Introduction to Critical Infrastructure Protection, OPSWAT Academy badge" width="200" height="200" loading="lazy" decoding="async"></a></li><li><a href="https://learn.365datascience.com/certificates/CC-4FB43C963A/" target="_blank" rel="noopener noreferrer" title="Deep Learning with PyTorch · 365 Data Science · Nov 2026"><img src="img/badges/365-pytorch.webp" alt="Deep Learning with PyTorch, 365 Data Science certificate" width="240" height="240" loading="lazy" decoding="async"></a></li><li><a href="https://learn.365datascience.com/certificates/CC-C60E8838AB/" target="_blank" rel="noopener noreferrer" title="Intro to Data Engineering · 365 Data Science · Nov 2026"><img src="img/badges/365-data-eng.webp" alt="Intro to Data Engineering, 365 Data Science certificate" width="240" height="240" loading="lazy" decoding="async"></a></li><li><a href="https://www.kaggle.com/learn/certification/mohammedatir97/intermediate-machine-learning" target="_blank" rel="noopener noreferrer" title="Intermediate Machine Learning · Kaggle · Nov 2026"><img src="img/badges/kaggle-intermediate.webp" alt="Intermediate Machine Learning, Kaggle certificate" width="240" height="240" loading="lazy" decoding="async"></a></li><li><a href="https://www.kaggle.com/learn/certification/mohammedatir97/intro-to-machine-learning" target="_blank" rel="noopener noreferrer" title="Intro to Machine Learning · Kaggle · Nov 2026"><img src="img/badges/kaggle-intro.webp" alt="Intro to Machine Learning, Kaggle certificate" width="240" height="240" loading="lazy" decoding="async"></a></li><li><a href="https://www.freecodecamp.org/certification/fcc-f9feb33e-a247-4e51-9a81-c4967d3ab239/data-analysis-with-python-v7" target="_blank" rel="noopener noreferrer" title="Data Analysis with Python · freeCodeCamp · Oct 2026"><img src="img/badges/fcc-data.webp" alt="Data Analysis with Python, freeCodeCamp certificate" width="240" height="240" loading="lazy" decoding="async"></a></li><li><a href="https://www.freecodecamp.org/certification/fcc-f9feb33e-a247-4e51-9a81-c4967d3ab239/foundational-c-sharp-with-microsoft" target="_blank" rel="noopener noreferrer" title="Foundational C# with Microsoft · freeCodeCamp · Oct 2026"><img src="img/badges/fcc-csharp.webp" alt="Foundational C# with Microsoft, freeCodeCamp certificate" width="240" height="240" loading="lazy" decoding="async"></a></li></ul>
+            <div class="cert-grid">
+                <section class="cert-group spot" aria-labelledby="ci-ibm">
+                    <header>
+                        <h3 id="ci-ibm">IBM</h3>
+                        <p>Cybersecurity Fluency pathway · 6</p>
+                    </header>
+                    <ul class="cert-list">
+                        <li>
+                            <a href="https://www.credly.com/badges/7dbd8a21-e05d-4d43-a4b0-d147d3f87e23" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/7dbd8a21.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+                                <span class="cert-name">Incident Response and Systems Forensics</span>
+                                <span class="cert-date">Nov 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.credly.com/badges/31efc12f-8d17-4a61-b54c-e2e09e146be8" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/31efc12f.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+                                <span class="cert-name">Security Operations and Management</span>
+                                <span class="cert-date">Nov 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.credly.com/badges/1603372c-e16c-4875-a3df-a7da564c6fa7" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/1603372c.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+                                <span class="cert-name">Cloud Security</span>
+                                <span class="cert-date">Nov 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.credly.com/badges/e0706273-df9c-4b12-ac49-1d88f0ee24a1" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/e0706273.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+                                <span class="cert-name">System and Network Security</span>
+                                <span class="cert-date">Oct 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.credly.com/badges/efe86c05-ed8f-4191-ab73-d9a34fbdd724" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/efe86c05.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+                                <span class="cert-name">Vulnerability Management</span>
+                                <span class="cert-date">Oct 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.credly.com/badges/86a70656-b473-47f6-a679-4da08ed20793" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/86a70656.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+                                <span class="cert-name">Governance, Risk, Compliance and Data Privacy</span>
+                                <span class="cert-date">Oct 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+                <section class="cert-group spot" aria-labelledby="ci-opsw">
+                    <header>
+                        <h3 id="ci-opsw">OPSWAT Academy</h3>
+                        <p>Critical infrastructure security · 2</p>
+                    </header>
+                    <ul class="cert-list">
+                        <li>
+                            <a href="https://learn.opswatacademy.com/certificate/8Z-yS2ktUA" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/opswat-ocfa.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+                                <span class="cert-name">Cybersecurity Fundamentals Associate (OCFA)</span>
+                                <span class="cert-date">Oct 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://learn.opswatacademy.com/certificate/TNe5i99r6g" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/opswat-icip.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+                                <span class="cert-name">Introduction to Critical Infrastructure Protection</span>
+                                <span class="cert-date">Oct 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+                <section class="cert-group spot" aria-labelledby="ci-cisc">
+                    <header>
+                        <h3 id="ci-cisc">Cisco</h3>
+                        <p>Networking Academy · 1</p>
+                    </header>
+                    <ul class="cert-list">
+                        <li>
+                            <a href="https://www.credly.com/badges/c74019c7-e8af-4c27-9dc2-f584548a14a1" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/c74019c7.webp" alt="" width="200" height="200" loading="lazy" decoding="async">
+                                <span class="cert-name">Introduction to Cybersecurity</span>
+                                <span class="cert-date">Jun 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+                <section class="cert-group spot" aria-labelledby="ci-365 ">
+                    <header>
+                        <h3 id="ci-365 ">365 Data Science</h3>
+                        <p>Deep learning and data · 2</p>
+                    </header>
+                    <ul class="cert-list">
+                        <li>
+                            <a href="https://learn.365datascience.com/certificates/CC-4FB43C963A/" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/365-pytorch.webp" alt="" width="240" height="240" loading="lazy" decoding="async">
+                                <span class="cert-name">Deep Learning with PyTorch</span>
+                                <span class="cert-date">Nov 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://learn.365datascience.com/certificates/CC-C60E8838AB/" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/365-data-eng.webp" alt="" width="240" height="240" loading="lazy" decoding="async">
+                                <span class="cert-name">Intro to Data Engineering</span>
+                                <span class="cert-date">Nov 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+                <section class="cert-group spot" aria-labelledby="ci-kagg">
+                    <header>
+                        <h3 id="ci-kagg">Kaggle</h3>
+                        <p>Machine learning · 2</p>
+                    </header>
+                    <ul class="cert-list">
+                        <li>
+                            <a href="https://www.kaggle.com/learn/certification/mohammedatir97/intermediate-machine-learning" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/kaggle-intermediate.webp" alt="" width="240" height="240" loading="lazy" decoding="async">
+                                <span class="cert-name">Intermediate Machine Learning</span>
+                                <span class="cert-date">Nov 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.kaggle.com/learn/certification/mohammedatir97/intro-to-machine-learning" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/kaggle-intro.webp" alt="" width="240" height="240" loading="lazy" decoding="async">
+                                <span class="cert-name">Intro to Machine Learning</span>
+                                <span class="cert-date">Nov 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+                <section class="cert-group spot" aria-labelledby="ci-free">
+                    <header>
+                        <h3 id="ci-free">freeCodeCamp</h3>
+                        <p>Programming · 2</p>
+                    </header>
+                    <ul class="cert-list">
+                        <li>
+                            <a href="https://www.freecodecamp.org/certification/fcc-f9feb33e-a247-4e51-9a81-c4967d3ab239/data-analysis-with-python-v7" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/fcc-data.webp" alt="" width="240" height="240" loading="lazy" decoding="async">
+                                <span class="cert-name">Data Analysis with Python</span>
+                                <span class="cert-date">Oct 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.freecodecamp.org/certification/fcc-f9feb33e-a247-4e51-9a81-c4967d3ab239/foundational-c-sharp-with-microsoft" target="_blank" rel="noopener noreferrer">
+                                <img class="cert-badge" src="img/badges/fcc-csharp.webp" alt="" width="240" height="240" loading="lazy" decoding="async">
+                                <span class="cert-name">Foundational C# with Microsoft</span>
+                                <span class="cert-date">Oct 2026</span>
+                                <span class="cert-verify">Verify<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></span>
+                            </a>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="platforms">
+                <h3>Where I practise</h3>
+                <ul><li><a href="https://www.root-me.org/Med_At" target="_blank" rel="noopener noreferrer"><span>Root-Me</span><span class="handle">Med_At</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></li><li><a href="https://profile.hackthebox.com/profile/01a101b1-f447-7124-aeb6-d67ae461069d" target="_blank" rel="noopener noreferrer"><span>Hack The Box</span><span class="handle">medAt</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></li><li><a href="https://www.kaggle.com/mohammedatir97" target="_blank" rel="noopener noreferrer"><span>Kaggle</span><span class="handle">mohammedatir97</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></li><li><a href="https://codeforces.com/profile/Med-Atir" target="_blank" rel="noopener noreferrer"><span>Codeforces</span><span class="handle">Med-Atir</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></li><li><a href="https://www.credly.com/users/atir-mohammed.e688f81f" target="_blank" rel="noopener noreferrer"><span>Credly</span><span class="handle">all badges</span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></li></ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+        <div class="container about about-solo">
+            <div class="about-body">
+                <p class="eyebrow">About</p>
+                <h2 id="about-title">Who I am</h2>
+                <p>I study Information Systems Security and Cyber Defense at ESI Rabat, after a DEUG in Applied Computer Science in El Jadida. Security appeals to me because it rewards knowing how things really work: packets, processes, memory, and the code in between.</p>
+                <p>I learn a system by rebuilding a small version of it. That is why my semaphores avoid <code>semaphore.h</code>, and why NetSentry exists in both Python and C++: the prototype showed what mattered, and the native rewrite made it fast and shippable.</p>
+                <p>I report numbers I can defend, together with their limits, because an honest limit is more useful to a team than a big claim.</p>
+                <p>I am used to working with others and to real deadlines: I delivered a platform for a paying client with one other developer, led a team of five on Sokoban, tutored first-year students in C and SQL, and ran student clubs. That taught me to explain my choices simply and to keep a group moving.</p>
+                <dl class="facts">
+                    <div><dt>Based in</dt><dd>Rabat, Morocco</dd></div>
+                    <div><dt>Languages</dt><dd>Arabic (native), French (fluent), English (professional)</dd></div>
+                    <div><dt>Looking for</dt><dd>A 1–2 month internship from July 2027 in security engineering, detection or systems</dd></div>
+                </dl>
+                <div class="toolbox"><div class="tool-col"><h3>Systems</h3><ul><li>C (C17), C++17</li><li>Linux, POSIX, pthreads</li><li>Qt 6, SDL3</li><li>CMake, Valgrind, ASan</li></ul></div><div class="tool-col"><h3>Security</h3><ul><li>Wireshark, Nmap</li><li>OWASP ZAP, CSP, HTTP headers</li><li>PcapPlusPlus, Scapy, libpcap</li><li>Autopsy, Kali Linux</li></ul></div><div class="tool-col"><h3>Machine learning</h3><ul><li>LightGBM, XGBoost</li><li>Isolation Forest, scikit-learn</li><li>PyTorch, ONNX Runtime</li><li>Pandas, NumPy</li></ul></div><div class="tool-col"><h3>Web &amp; ops</h3><ul><li>TypeScript, React</li><li>Python, Django REST</li><li>PostgreSQL, MySQL, SQLite</li><li>Docker, Caddy, Git</li></ul></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-inner">
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Have an internship or a project in mind?</h2>
+            <p>Email is the fastest way to reach me.</p>
+            <a class="contact-mail" href="mailto:mohammedatir97@gmail.com"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>mohammedatir97@gmail.com</span></a>
+            <div class="contact-actions">
+                <a class="btn btn-primary" href="CV-fr.pdf" download="Mohammed-Atir-CV-FR.pdf" hreflang="fr" lang="fr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>CV en français</span></a>
+                <a class="btn btn-ghost" href="CV.pdf" download="Mohammed-Atir-CV-EN.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>CV in English</span></a>
+                <a class="btn btn-ghost" href="https://www.linkedin.com/in/atir-mohammed-a00a2434b/" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg><span>LinkedIn</span></a>
+                <a class="btn btn-ghost" href="https://github.com/Med-Atir" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg><span>GitHub</span></a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© <span id="year">2026</span> Mohammed Atir</p>
+        <p>Hand-written HTML, CSS and JavaScript. <a class="text-link" href="https://github.com/Med-Atir/Med-Atir.github.io" target="_blank" rel="noopener noreferrer">Source<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></p>
+    </div>
+</footer>
+
+<dialog class="case" id="case-dialog" aria-labelledby="case-heading">
+    <button type="button" class="icon-btn case-close" id="case-close" aria-label="Close case study"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="case-content" id="case-content"></div>
+</dialog>
+
+<script src="script.js?v=20261221h"></script>
+</body>
+</html>

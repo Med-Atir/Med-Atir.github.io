@@ -1,0 +1,112 @@
+% English CV. Layout: cvstyle.sty (single column, ATS-friendly). cv-fr.tex mirrors this file.
+% Build: latexmk -pdf cv-en.tex
+\documentclass[10pt,a4paper]{article}
+\usepackage[english]{babel}
+\usepackage{cvstyle}
+\hypersetup{pdftitle={Mohammed Atir - CV (English)},pdfauthor={Mohammed Atir},
+  pdfsubject={Cybersecurity engineering student, summer internship 2027},
+  pdfkeywords={cybersecurity, intrusion detection, C++, Linux, Python, machine learning, OWASP, internship}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\bfseries Mohammed Atir}\\[4pt]
+  {\large Cybersecurity Engineering Student \,|\, Summer Internship from July 2027}\\[3pt]
+  \small
+  \ico{\faMapMarker*}\ Rabat, Morocco \quad
+  \ico{\faPhone*}\ +212 761-847358 \quad
+  \href{mailto:mohammedatir97@gmail.com}{\ico{\faEnvelope}\ mohammedatir97@gmail.com}\\[2pt]
+  \href{https://med-atir.github.io}{\ico{\faGlobe}\ med-atir.github.io} \quad
+  \href{https://www.linkedin.com/in/atir-mohammed-a00a2434b/}{\ico{\faLinkedin}\ atir-mohammed} \quad
+  \href{https://github.com/Med-Atir}{\ico{\faGithub}\ Med-Atir} \quad
+  \href{https://www.root-me.org/Med_At}{\ico{\faFlag}\ Root-Me: Med\_At}
+\end{center}
+\vspace{-6pt}
+
+\section{Summary}
+\small Cybersecurity engineering student at ESI Rabat who likes to understand how things work underneath: networks, operating systems and the low-level code that runs on them. Rigorous, curious and used to teamwork, from leading a five-person project to delivering software for a paying client. Looking for a 1--2 month summer internship in cybersecurity from July 2027.
+
+\section{Education}
+\begin{entries}
+  \item \entry{ESI Rabat (École des Sciences de l'Information)}{Sep 2026 -- Present (Expected 2029)}
+    {Engineering Degree, Information Systems Security and Cyber Defense (ISSIC)}{Rabat, Morocco}
+  \item \entry{Faculty of Sciences, Chouaïb Doukkali University}{2024 -- 2026}
+    {DEUG in Applied Computer Science}{El Jadida, Morocco}
+\end{entries}
+
+\section{Experience}
+\begin{entries}
+  \item \entry{Freelance Full-Stack Developer}{Dec 2026}
+    {FAYOU Fitness (paid client project, team of 2) \,|\, \href{https://www.fayoufitness.ma}{fayoufitness.ma}}{Casablanca, Morocco}
+  \begin{bullets}
+    \item Built the public website in React and TypeScript, pre-rendered from the catalog, and admin-app features on Django REST and PostgreSQL (PDF receipts, catalog publishing).
+    \item Led the site's OWASP security audit: strict Content-Security-Policy without inline scripts and no tracking before consent (Moroccan Law 09-08); 78/78 browser tests passed, including 28 security tests, with no exploitable vulnerability found.
+    \item Deployed with Docker and Caddy (HTTPS, HSTS) on an Azure VM, with deploy, backup and test scripts.
+  \end{bullets}
+\end{entries}
+
+\section{Projects}
+\begin{entries}
+  \item \projectline{\href{https://github.com/Med-Atir/NetSentry}{NetSentry: Network Intrusion Detection System}}{C++17, Qt 6, PcapPlusPlus, ONNX Runtime, SQLite}{Nov 2026}
+  \begin{bullets}
+    \item Built a native NIDS in C++ that decodes packets, groups them into bidirectional flows and extracts 30 features per flow.
+    \item Designed a two-stage detector: LightGBM reached 98\% accuracy and 0.91 macro F1 on 1.33M held-out CIC-IDS-2018 flows; an Isolation Forest adds a second opinion (ROC-AUC 0.86). Processed 428,713 packets in one session with no crashes.
+  \end{bullets}
+    \item \projectline{\href{https://github.com/Med-Atir/NetAssas}{NetAssas: Python IDS Prototype}}{Python, Scapy, XGBoost, PyQt6}{Jun 2026}
+  \begin{bullets}
+    \item Live Scapy capture scored by XGBoost and an Isolation Forest, with optional blocking through Windows Firewall; shipped as a standalone executable and later rewritten in C++ as NetSentry.
+  \end{bullets}
+\item \projectline{\href{https://github.com/Med-Atir/Sokoban}{Sokoban Puzzle Game (team lead of 5)}}{C17, SDL3, CMake, Valgrind}{Dec 2026}
+  \begin{bullets}
+    \item Defined the three-layer architecture and header contracts; wrote the game loop, undo/redo stacks and a BFS solver for hints and optimal solutions; checked memory with Valgrind and AddressSanitizer.
+  \end{bullets}
+  \item \projectline{\href{https://github.com/Med-Atir/posix-semaphores-from-scratch}{Semaphores from Scratch}}{C, Linux, POSIX signals, mmap, pthreads}{Nov 2026}
+  \begin{bullets}
+    \item Reimplemented Dijkstra semaphores with shared memory and signals, in process and thread versions, for the Producer-Consumer problem; documented lost wake-ups and multi-core atomicity limits.
+  \end{bullets}
+  \item \projectline{\href{https://github.com/Med-Atir/E-class-desktop-version-}{E-Class Desktop: E-Learning Application}}{C++, Qt 6, SQLite, UML}{May 2026}
+  \begin{bullets}
+    \item Qt app for professors and students on an adapted MVC design: one database class isolates all data access, so SQLite can be swapped by changing a single class; lazy loading by ID keeps memory low.
+  \end{bullets}
+  \item \projectline{\href{https://github.com/Med-Atir/E-class-web-version-}{E-Class Web: Class Management Platform}}{PHP, MySQL, HTML, CSS, JavaScript}{Jun 2026}
+  \begin{bullets}
+    \item Framework-free PHP web version with session-based access for professors and students, on a MySQL schema with strict foreign keys and junction tables for many-to-many relations, designed from UML use-case and class diagrams.
+  \end{bullets}
+\end{entries}
+
+\section{Technical Skills}
+\small
+\textbf{Languages:} C, C++17, Python, TypeScript, SQL, Bash, PHP, JavaScript\\
+\textbf{Security:} Wireshark, Nmap, OWASP ZAP, OWASP Top 10, Content-Security-Policy, PcapPlusPlus, Scapy, libpcap, Kali Linux\\
+\textbf{Machine Learning:} LightGBM, XGBoost, Isolation Forest, scikit-learn, PyTorch, ONNX Runtime, Pandas, NumPy\\
+\textbf{Systems and Web:} Linux, POSIX, pthreads, Qt 6, SDL3, CMake, Valgrind, Docker, Django REST, React, PostgreSQL, Git
+
+\section{Certifications}
+\certgroup{Cybersecurity}
+\begin{bullets}
+  \item \textbf{IBM:} \href{https://www.credly.com/badges/7dbd8a21-e05d-4d43-a4b0-d147d3f87e23}{Incident Response and Systems Forensics} \certsep
+  \href{https://www.credly.com/badges/31efc12f-8d17-4a61-b54c-e2e09e146be8}{Security Operations and Management} \certsep
+  \href{https://www.credly.com/badges/efe86c05-ed8f-4191-ab73-d9a34fbdd724}{Vulnerability Management} \certsep
+  \href{https://www.credly.com/badges/e0706273-df9c-4b12-ac49-1d88f0ee24a1}{System and Network Security} \certsep
+  \href{https://www.credly.com/badges/1603372c-e16c-4875-a3df-a7da564c6fa7}{Cloud Security} \certsep
+  \href{https://www.credly.com/badges/86a70656-b473-47f6-a679-4da08ed20793}{Governance, Risk, Compliance and Data Privacy}
+  \item \textbf{OPSWAT:} \href{https://learn.opswatacademy.com/certificate/8Z-yS2ktUA}{Cybersecurity Fundamentals Associate (OCFA)} \certsep
+  \href{https://learn.opswatacademy.com/certificate/TNe5i99r6g}{Introduction to Critical Infrastructure Protection (ICIP)}
+  \item \textbf{Cisco:} \href{https://www.credly.com/badges/c74019c7-e8af-4c27-9dc2-f584548a14a1}{Introduction to Cybersecurity}
+\end{bullets}
+\certgroup{AI, Data and Programming}
+\begin{bullets}
+  \item \textbf{365 Data Science:} \href{https://learn.365datascience.com/certificates/CC-4FB43C963A/}{Deep Learning with PyTorch} \certsep
+  \href{https://learn.365datascience.com/certificates/CC-C60E8838AB/}{Intro to Data Engineering}
+  \item \textbf{Kaggle:} \href{https://www.kaggle.com/learn/certification/mohammedatir97/intermediate-machine-learning}{Intermediate Machine Learning} \certsep
+  \href{https://www.kaggle.com/learn/certification/mohammedatir97/intro-to-machine-learning}{Intro to Machine Learning}
+  \item \textbf{freeCodeCamp:} \href{https://www.freecodecamp.org/certification/fcc-f9feb33e-a247-4e51-9a81-c4967d3ab239/data-analysis-with-python-v7}{Data Analysis with Python} \certsep
+  \href{https://www.freecodecamp.org/certification/fcc-f9feb33e-a247-4e51-9a81-c4967d3ab239/foundational-c-sharp-with-microsoft}{Foundational C\# with Microsoft}
+\end{bullets}
+
+\section{Leadership and Languages}
+\small
+\textbf{Leadership:} President, Iron Will Sports Club (2024--2025); IT Lead, university residence sports club (2024--2026)\\
+\textbf{Languages:} Arabic (native), French (fluent), English (professional)
+
+\end{document}
